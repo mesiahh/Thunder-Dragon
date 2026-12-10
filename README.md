@@ -48,13 +48,13 @@ built on one conviction: *a value must be refined before it is trusted.*
 <td align="center" width="50%">
 <img src="assets/members/member1.gif" alt="First Pillar" width="220"><br>
 <sub>FIRST PILLAR</sub><br>
-<b>Laurenz Mesiah Palanas</b><br>
+<b><a href="https://github.com/mesiahh">Laurenz Mesiah Palanas</a></b><br>
 <i>The Thunder Genesis Dragon Sovereign</i>
 </td>
 <td align="center" width="50%">
 <img src="assets/members/member2.gif" alt="Second Pillar" width="220"><br>
 <sub>SECOND PILLAR</sub><br>
-<b>Von Malingin</b><br>
+<b><a href="https://github.com/justrayn">Von Malingin</a></b><br>
 <i>The Keeper of the Thunder Scriptures</i>
 </td>
 </tr>
@@ -62,13 +62,13 @@ built on one conviction: *a value must be refined before it is trusted.*
 <td align="center" width="50%">
 <img src="assets/members/member3.gif" alt="Third Pillar" width="220"><br>
 <sub>THIRD PILLAR</sub><br>
-<b>Myles Oncines</b><br>
+<b><a href="https://github.com/Mehlzol">Myles Oncines</a></b><br>
 <i>Refiner of the Thunder Poison Draconic Arts</i>
 </td>
 <td align="center" width="50%">
 <img src="assets/members/member4.gif" alt="Fourth Pillar" width="220"><br>
 <sub>FOURTH PILLAR</sub><br>
-<b>Nathanne Constiniano</b><br>
+<b><a href="https://github.com/concie-cloud">Nathanne Constiniano</a></b><br>
 <i>The Sleeping Guardian of the Thunder Foundation</i>
 </td>
 </tr>
