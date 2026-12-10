@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# ⚡ THUNDER DRAGON ⚡
+# ⚡ THE THUNDER DRAGON ⚡
 
 ### 雷 龙 &nbsp;·&nbsp; The Programming Language of Heavenly Refinement
 
