@@ -1,111 +1,250 @@
+<a id="top"></a>
+
 <div align="center">
 
 # ⚡ THUNDER DRAGON ⚡
-### THE DAO OF REFINED COMPUTATION
 
-**A proposed general-purpose · statically typed · multi-paradigm programming language**
+### 雷 龙 &nbsp;·&nbsp; The Programming Language of Heavenly Refinement
 
-<img src="assets/thunder-dragon-banner.gif" alt="Thunder Dragon — animated project banner" width="100%">
+<img src="assets/thunder-dragon-banner.gif" alt="Thunder Dragon animated banner" width="440">
 
-*“When uncertainty gathers like storm clouds, let every value face refinement; when promises are spoken, let them answer to the heavens.”*
+<br>
 
-**Refinement before Trust · Precision before Power · Mastery through Tribulation**
+*"When mortal syntax falters beneath the weight of chaos, the Thunder Dragon shall descend."*
 
-[Language Specification](docs/ThunderDragon-Specification.md) · [The Nine Mysteries](#ii--the-nine-mysteries) · [Code Showcase](#v--witness-the-heavenly-arts--thunder-dragon-transcension) · [Roadmap](#viii--the-path-to-ascension)
+<br>
+
+**Thunder Dragon (TD)** is a statically typed, multi-paradigm programming language<br>
+built on one conviction: *a value must be refined before it is trusted.*
+
+<br>
+
+<a href="0.1.0/README.md"><img src="https://img.shields.io/badge/version-0.1.0-7b2ff7?style=for-the-badge&labelColor=0b0b14" alt="Version 0.1.0"></a>
+<a href="#realms"><img src="https://img.shields.io/badge/realm-Foundation%20prototype-3d7bff?style=for-the-badge&labelColor=0b0b14" alt="Foundation realm prototype"></a>
+<a href="#begin"><img src="https://img.shields.io/badge/python-3.8%2B-c9a227?style=for-the-badge&labelColor=0b0b14" alt="Python 3.8 or newer"></a>
+<a href="0.1.0/LICENSE"><img src="https://img.shields.io/badge/license-MIT-8a8aa3?style=for-the-badge&labelColor=0b0b14" alt="MIT License"></a>
+
+<br><br>
+
+[**Pillars**](#pillars) &nbsp;·&nbsp; [**Edict**](#edict) &nbsp;·&nbsp; [**Nine Mysteries**](#mysteries) &nbsp;·&nbsp; [**Four Dao**](#dao) &nbsp;·&nbsp; [**Realms**](#realms)<br>
+[**Transcension**](#transcension) &nbsp;·&nbsp; [**Tribulation**](#tribulation) &nbsp;·&nbsp; [**Begin**](#begin) &nbsp;·&nbsp; [**Scriptures**](#scriptures) &nbsp;·&nbsp; [**Ascension**](#ascension)
 
 </div>
 
----
+<br>
 
-## I — The Heavenly Edict
+<a id="pillars"></a>
 
-> *A language is not made mighty by the commands it permits, but by the guarantees it seeks to uphold.*
+<div align="center">
 
-**Thunder Dragon (TD)** is a proposed general-purpose, statically typed, multi-paradigm programming language. Its design explores a programming model in which refinement types, contracts, and boundary-focused testing are central ideas rather than afterthoughts.
+<sub>四 柱</sub>
 
-Its cultivation-inspired vocabulary gives familiar programming concepts a shared identity:
+## ☯ The Four Pillars ☯
 
-- Values are refined before they are trusted.
-- Preconditions and postconditions make expectations explicit.
-- Invariants preserve the integrity of objects.
-- Progressive language realms introduce concepts in deliberate stages.
-
-Beneath the mythology is a recognizable language design: imperative execution, object-oriented structure, functional capabilities, and a type system intended to express stronger guarantees.
-
-<details>
-<summary><strong>At a glance — the design in brief</strong></summary>
-
-| Attribute | Design |
-|:---|:---|
-| Name | Thunder Dragon (TD) |
-| Category | Proposed general-purpose programming language |
-| Typing | Statically typed |
-| Paradigms | Imperative / procedural, object-oriented, functional, refinement and contracts |
-| Design emphasis | Refinement, explicit contracts, boundary testing |
-| Current state | Language specification; compiler and runtime not yet implemented |
-
-</details>
-
-## II — The Nine Mysteries
-
-*Nine arts. Nine expressions of one principle: make the guarantees of a program visible.*
-
-| The Heavenly Art | Technical counterpart | What it is designed to express |
-|:---|:---|:---|
-| 💊 **Pills** | Refinement Types | Types constrained by declared conditions, so values can be required to satisfy predicates. |
-| ⚡ **Tribulations** | Automatic Boundary Testing | Generated test cases that challenge refinement rules, especially around their boundaries. |
-| 📜 **Oaths** | Preconditions | Conditions that must hold before an operation proceeds. |
-| 🤝 **Vows** | Postconditions | Conditions that a function promises to establish upon completion. |
-| ❤️ **Hearts** | Class Invariants | Rules intended to preserve the valid internal state of an object. |
-| 🌌 **Realms** | Progressive Language Levels | Staged learning levels that introduce capabilities progressively. |
-| 🏯 **Clans** | Classes and Objects | Structures for encapsulation, inheritance, and polymorphism. |
-| 🔮 **Divine** | Pattern Matching | Structured matching across possible values, with an emphasis on exhaustiveness. |
-| 🐉 **The Steward** | Proposed Generational Garbage Collection | A designed automatic memory-management system intended to reclaim memory by generations. |
-
-<sub>These are elements of the language design. Their presence in the specification does not imply that they have been implemented.</sub>
-
-## III — The Four Great Dao
-
-Thunder Dragon brings together four complementary programming paradigms. Each offers a different way to organize computation.
-
-| Discipline | Programming paradigm | Design role |
-|:---:|:---|:---|
-| I | **Imperative / Procedural** | The foundation: statements, control flow, and functions. |
-| II | **Object-Oriented** | The structure: classes, objects, encapsulation, inheritance, and polymorphism. |
-| III | **Functional** | The expression: functional techniques as part of a multi-paradigm language. |
-| IV | **Refinement and Contracts** | The guarantees: constrained values and explicit correctness conditions. |
-
-The intent is not to force every problem into one style. It is to let a programmer choose the discipline suited to the task while keeping correctness concerns in view.
-
-## IV — The Nine Heavens
-
-*No disciple begins at the summit. Each realm establishes the foundation for the next.*
-
-Thunder Dragon's proposed learning progression is divided into four Realms:
-
-| Realm | Teachings introduced | Intended milestone |
-|:---|:---|:---|
-| **01 · Foundation** | Variables, input/output, conditions, loops, and functions | Write and understand fundamental programs. |
-| **02 · Bone Tempering** | Clans, objects, inheritance, and polymorphism | Build programs with stronger structural organization. |
-| **03 · Profound Heaven** | Functional programming, Pills, and contracts | Explore refinement and deeper correctness concepts. |
-| **04 · Nine Heavens** | Proposed advanced language capabilities | Progress toward more sophisticated language concepts. |
-
-The name *Nine Heavens* is the highest stage in the proposed progression; the current roadmap describes four named learning realms.
-
----
-
-# V — Witness the Heavenly Arts — Thunder Dragon Transcension
-
-*“Let the code bear witness. Two languages may express the same intention through different forms.”*
-
-The following examples present the proposed Thunder Dragon syntax beside equivalent C code. The output is **expected output derived from the examples**, not the result of compiling or executing Thunder Dragon. No Thunder Dragon compiler or runtime is currently implemented.
-
-## 1. The First Awakening — Hello World
+*Four Pillars, one Dao. Bound by the covenant of creation.*
 
 <table>
 <tr>
-<th align="left">⚡ Thunder Dragon (proposed syntax)</th>
-<th align="left">⚙️ C</th>
+<td align="center" width="50%">
+<img src="assets/members/member1.gif" alt="First Pillar" width="220"><br>
+<sub>FIRST PILLAR</sub><br>
+<b>Name</b><br>
+<i>Grand Architect</i>
+</td>
+<td align="center" width="50%">
+<img src="assets/members/member2.gif" alt="Second Pillar" width="220"><br>
+<sub>SECOND PILLAR</sub><br>
+<b>Name</b><br>
+<i>Keeper of the Scriptures</i>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="assets/members/member3.gif" alt="Third Pillar" width="220"><br>
+<sub>THIRD PILLAR</sub><br>
+<b>Name</b><br>
+<i>Refiner of the Arts</i>
+</td>
+<td align="center" width="50%">
+<img src="assets/members/member4.gif" alt="Fourth Pillar" width="220"><br>
+<sub>FOURTH PILLAR</sub><br>
+<b>Name</b><br>
+<i>Guardian of the Foundation</i>
+</td>
+</tr>
+</table>
+
+</div>
+
+<div align="center">· ─────── ⚡ ─────── ·</div>
+
+<a id="edict"></a>
+
+<sub>第一章 · 天旨</sub>
+
+## I. The Heavenly Edict — What Is Thunder Dragon?
+
+> *"He who accepts unrefined power invites calamity. He who tempers it shall command the heavens."*
+
+Most program errors begin the same way: a value arrives that nobody checked, a promise is made that nobody enforces, a boundary is left unexamined. Thunder Dragon is designed around removing those gaps.
+
+It is a **general-purpose, statically typed, multi-paradigm** language. Beneath its cultivation vocabulary sits a familiar foundation: structured syntax, static types, imperative execution, object-oriented clans and functional arts. What sets it apart is that **correctness rules are written in the language itself**: refinement types (Pills), contracts (Oaths, Vows, Hearts) and generated boundary tests (Tribulations).
+
+The vocabulary follows Chinese cultivation tradition, where a disciple tempers a foundation, refines their essence, endures tribulation and ascends realm by realm. In Thunder Dragon, the learner does the same: the language is unlocked one **Realm** at a time.
+
+> [!NOTE]
+> **Where the Dragon stands today.** The full language is a **design specification**. Version **0.1.0** is a working **prototype interpreter for the Foundation realm only**, written in Python, with a VS Code extension and 48 automated tests. Every higher realm (Clans, Pills, contracts, Tribulations, Divine) and the Steward are specified but **not yet implemented**. Each section below marks which is which.
+
+<div align="center">· ─────── ⚡ ─────── ·</div>
+
+<a id="mysteries"></a>
+
+<sub>第二章 · 九玄</sub>
+
+## II. The Nine Mysteries — Defining Techniques
+
+*"A cultivator's strength is not measured by the power he possesses, but by the purity with which he commands it."*
+
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
+<h1>丹</h1>
+<b>PILLS</b><br>
+<sub>Refinement Types</sub><br><br>
+Untrusted values become types that are guaranteed to satisfy a declared rule.<br><br>
+<code>pill</code> <code>where</code> <code>it</code><br>
+<sub>Profound Heaven · specified</sub>
+</td>
+<td align="center" width="33%" valign="top">
+<h1>劫</h1>
+<b>TRIBULATIONS</b><br>
+<sub>Automatic Boundary Testing</sub><br><br>
+Test blocks that strike declared rules with generated inputs, above all at their edges.<br><br>
+<code>tribulation</code> <code>withstand</code> <code>for</code><br>
+<sub>Profound Heaven · specified</sub>
+</td>
+<td align="center" width="33%" valign="top">
+<h1>誓</h1>
+<b>OATHS</b><br>
+<sub>Preconditions</sub><br><br>
+What the caller must guarantee before an art (function) may begin.<br><br>
+<code>oath</code><br>
+<sub>Profound Heaven · specified</sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<h1>愿</h1>
+<b>VOWS</b><br>
+<sub>Postconditions</sub><br><br>
+What an art promises about its result, and how state changed since it began.<br><br>
+<code>vow</code> <code>outcome</code> <code>former</code><br>
+<sub>Profound Heaven · specified</sub>
+</td>
+<td align="center" valign="top">
+<h1>心</h1>
+<b>HEARTS</b><br>
+<sub>Class Invariants</sub><br><br>
+The heart demon: a promise about an object's state that must always hold.<br><br>
+<code>heart</code><br>
+<sub>Profound Heaven · specified</sub>
+</td>
+<td align="center" valign="top">
+<h1>境</h1>
+<b>REALMS</b><br>
+<sub>Progressive Language Levels</sub><br><br>
+Each file declares its realm; features from a higher realm are refused with a clear explanation.<br><br>
+<code>realm</code><br>
+<sub><b>Foundation · running in 0.1.0</b></sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<h1>宗</h1>
+<b>CLANS</b><br>
+<sub>Classes and Objects</sub><br><br>
+Encapsulation, inheritance and polymorphism through clans, scriptures and descent.<br><br>
+<code>clan</code> <code>forge</code> <code>descends</code><br>
+<sub>Bone Tempering · specified</sub>
+</td>
+<td align="center" valign="top">
+<h1>卜</h1>
+<b>DIVINE</b><br>
+<sub>Pattern Matching</sub><br><br>
+Discern which pattern a value matches, through structured and exhaustive matching.<br><br>
+<code>divine</code><br>
+<sub>Qi Gathering · specified</sub>
+</td>
+<td align="center" valign="top">
+<h1>管</h1>
+<b>THE STEWARD</b><br>
+<sub>Generational Garbage Collection</sub><br><br>
+A proposed collector that reclaims memory by object generation in a future standalone runtime.<br><br>
+<sub>Runtime design · proposed</sub>
+</td>
+</tr>
+</table>
+
+<div align="center">· ─────── ⚡ ─────── ·</div>
+
+<a id="dao"></a>
+
+<sub>第三章 · 四大道</sub>
+
+## III. The Four Great Dao — Programming Paradigms
+
+*"The path of one discipline is narrow; the union of many disciplines is the path to supremacy."*
+
+| | Paradigm | Cultivation | In 0.1.0 |
+|:---:|:---|:---|:---|
+| **壹** | Imperative / Procedural | The Foundation of Execution | ✅ Runnable |
+| **贰** | Object-Oriented | The Tempering of Clans | 📜 Specified |
+| **叁** | Functional | The Profound Understanding | 📜 Specified |
+| **肆** | Refinement and Contracts | The Dao of Absolute Integrity | 📜 Specified |
+
+A disciple begins with plain instructions and advances toward stronger guarantees. Each Dao adds to the one beneath it rather than replacing it.
+
+<div align="center">· ─────── ⚡ ─────── ·</div>
+
+<a id="realms"></a>
+
+<sub>第四章 · 境界</sub>
+
+## IV. The Realms of Ascension — Progressive Language Levels
+
+*"No immortal is born in the Ninth Heaven. Every ascension begins with the first step upon the mortal earth."*
+
+Every Thunder Dragon file opens with a realm line, such as `realm foundation`. The checker then admits only the features of that realm and the realms below it. A disciple is never burdened with the mysteries of the heavens before their foundation is established.
+
+| | Realm | Unlocks | Status |
+|:---:|:---|:---|:---|
+| **1** | **Foundation Establishment** 筑基<br><sub>`realm foundation`</sub> | Bindings (`dao` `seal` `flow`), I/O, `sense`, `cultivate`, `circulate`, arts (functions), recursion, `refine … otherwise`, `List<T>` | ⚡ **Implemented in 0.1.0** |
+| **2** | **Qi Gathering** 聚气<br><sub>`realm qi_gathering`</sub> | Domains and `absorb` (modules), `divine`, `grade` (enums), `Fate` / `Boon` / `Bane`, `wu` (absence) | 📜 Specified |
+| **3** | **Bone Tempering** 锻骨<br><sub>`realm bone_tempering`</sub> | Clans, `forge`, `origin`, `descends`, `surpass`, scriptures (interfaces), visibility | 📜 Specified |
+| **4** | **Profound Heaven** 天玄<br><sub>`realm profound_heaven`</sub> | Pills, Oaths, Vows, Hearts, Tribulations: the full language | 📜 Specified |
+| **5** | **Nine Heavens** 九天<br><sub>`realm nine_heavens`</sub> | Reserved for advanced capabilities | 🌌 Future study |
+
+<div align="center">· ─────── ⚡ ─────── ·</div>
+
+<a id="transcension"></a>
+
+<sub>第五章 · 演武</sub>
+
+## V. Witness the Heavenly Arts — Thunder Dragon Transcension
+
+*"Words without demonstration are but empty scriptures. Let the code bear witness to the ascension of a new Dao."*
+
+Each art below is shown beside its equivalent in C. These are complete programs, not fragments.
+
+> [!TIP]
+> **Verified output.** Every Thunder Dragon program in this section was run with the `td` 0.1.0 Foundation interpreter, and every C program was compiled with `gcc`. The output panels show what they actually printed.
+
+### 1 · The First Awakening — Hello World
+
+<table>
+<tr>
+<th width="50%">⚡ Thunder Dragon</th>
+<th width="50%">⚙️ C</th>
 </tr>
 <tr>
 <td valign="top">
@@ -132,37 +271,44 @@ int main(void) {
 
 </td>
 </tr>
-</table>
-
-**Expected output**
+<tr>
+<td colspan="2">
 
 ```text
 The dragon awakens.
 ```
 
-## 2. Immutable and Mutable Essence
+</td>
+</tr>
+</table>
 
-The example illustrates three proposed binding forms: `dao`, `seal`, and `flow`.
+`awaken` is the entry point, like C's `main`. `proclaim` prints a value and ends the line. No semicolons, no return code to remember.
+
+*Two different tongues. One manifestation.*
+
+### 2 · The Dao of Immutable and Mutable Essence
 
 <table>
 <tr>
-<th align="left">⚡ Thunder Dragon (proposed syntax)</th>
-<th align="left">⚙️ C</th>
+<th width="50%">⚡ Thunder Dragon</th>
+<th width="50%">⚙️ C</th>
 </tr>
 <tr>
 <td valign="top">
 
 ```text
+realm foundation
+
 dao MAX_DISCIPLES: Int = 100
 
-seal sect_name = "Azure Peak"
+awaken {
+    seal sect_name = "Azure Peak"
+    flow disciples = 12
+    disciples += 3
 
-flow disciples = 12
-
-disciples += 3
-
-proclaim("Sect: {sect_name}")
-proclaim("Disciples: {disciples}")
+    proclaim("Sect: {sect_name}")
+    proclaim("Disciples: {disciples} of {MAX_DISCIPLES}")
+}
 ```
 
 </td>
@@ -176,45 +322,62 @@ proclaim("Disciples: {disciples}")
 int main(void) {
     const char *sect_name = "Azure Peak";
     int disciples = 12;
-
     disciples += 3;
 
     printf("Sect: %s\n", sect_name);
-    printf("Disciples: %d\n", disciples);
+    printf("Disciples: %d of %d\n",
+           disciples, MAX_DISCIPLES);
     return 0;
 }
 ```
 
 </td>
 </tr>
-</table>
-
-**Expected output**
+<tr>
+<td colspan="2">
 
 ```text
 Sect: Azure Peak
-Disciples: 15
+Disciples: 15 of 100
 ```
 
-## 3. Divine Judgment — Conditional Statements
+</td>
+</tr>
+</table>
+
+Thunder Dragon has three binding kinds where C mixes `#define`, `const` and plain variables:
+
+| Keyword | Meaning | Nearest C |
+|:---|:---|:---|
+| `dao` | An eternal law, fixed before the program runs | `#define` / compile-time constant |
+| `seal` | Set once, never reassigned | `const` |
+| `flow` | May change, like qi moving through the meridians | an ordinary variable |
+
+Text interpolation (`"{disciples}"`) replaces C's format specifiers.
+
+### 3 · The Art of Divine Judgment — Conditional Statements
 
 <table>
 <tr>
-<th align="left">⚡ Thunder Dragon (proposed syntax)</th>
-<th align="left">⚙️ C</th>
+<th width="50%">⚡ Thunder Dragon</th>
+<th width="50%">⚙️ C</th>
 </tr>
 <tr>
 <td valign="top">
 
 ```text
-seal purity = 87
+realm foundation
 
-sense (purity >= 90) {
-    proclaim("Heaven grade")
-} otherwise sense (purity >= 60) {
-    proclaim("Earth grade")
-} otherwise {
-    proclaim("Mortal grade")
+awaken {
+    seal purity = 87
+
+    sense (purity >= 90) {
+        proclaim("Heaven grade")
+    } otherwise sense (purity >= 60) {
+        proclaim("Earth grade")
+    } otherwise {
+        proclaim("Mortal grade")
+    }
 }
 ```
 
@@ -234,37 +397,47 @@ int main(void) {
     } else {
         printf("Mortal grade\n");
     }
-
     return 0;
 }
 ```
 
 </td>
 </tr>
-</table>
-
-**Expected output**
+<tr>
+<td colspan="2">
 
 ```text
 Earth grade
 ```
 
-## 4. Circulation — Loops
+</td>
+</tr>
+</table>
+
+`sense` / `otherwise` map directly to `if` / `else`. One difference is deliberate: a condition **must be a `Bool`** (`yang` or `yin`). Where C accepts `if (purity)`, Thunder Dragon refuses it and asks for an explicit comparison.
+
+*The judgment remains unchanged, yet the incantations differ.*
+
+### 4 · The Art of Circulation — Loops
 
 <table>
 <tr>
-<th align="left">⚡ Thunder Dragon (proposed syntax)</th>
-<th align="left">⚙️ C</th>
+<th width="50%">⚡ Thunder Dragon</th>
+<th width="50%">⚙️ C</th>
 </tr>
 <tr>
 <td valign="top">
 
 ```text
-flow qi = 3
+realm foundation
 
-cultivate (qi > 0) {
-    proclaim("Circulating... {qi} left")
-    qi -= 1
+awaken {
+    flow qi = 3
+
+    cultivate (qi > 0) {
+        proclaim("Circulating... {qi} left")
+        qi -= 1
+    }
 }
 ```
 
@@ -281,16 +454,14 @@ int main(void) {
         printf("Circulating... %d left\n", qi);
         qi -= 1;
     }
-
     return 0;
 }
 ```
 
 </td>
 </tr>
-</table>
-
-**Expected output**
+<tr>
+<td colspan="2">
 
 ```text
 Circulating... 3 left
@@ -298,174 +469,353 @@ Circulating... 2 left
 Circulating... 1 left
 ```
 
-## 5. Refinement — Pills
-
-A Pill represents the design's refinement-type concept: a value is associated with a declared condition that it must satisfy. The specification defines the intended refinement rules.
-
-The README does not reproduce a Pill code sample because its exact syntax should be taken directly from the language specification rather than improvised here.
-
-[Read the specification for the complete Pill syntax and refinement rules](docs/ThunderDragon-Specification.md).
-
-> **Reading the examples correctly:** The Thunder Dragon snippets are demonstrations of proposed syntax. Their expected outputs illustrate the intended behavior; they are not verified compiler results.
-
-## VI — The Heavenly Tribulation
-
-*“A promise untested is a gate left unguarded.”*
-
-Thunder Dragon's design connects refinement and contracts with automatic scrutiny:
-
-- **Pills** define conditions that values must satisfy.
-- **Tribulations** are intended to generate tests that challenge refinement rules, particularly at boundary values.
-- **Oaths** express preconditions that must hold before an operation.
-- **Vows** express postconditions that must hold after an operation.
-- **Hearts** express invariants intended to preserve object validity.
-
-Together, these ideas describe a language in which correctness conditions are part of the design vocabulary.
-
-They remain proposed language features. The automatic testing and enforcement mechanisms have not yet been implemented.
-
-## VII — The Four Pillars
-
-<div align="center">
-
-*Four creators. Four charges. One undertaking.*
-
-<table>
-<tr>
-<th align="center">FIRST PILLAR</th>
-<th align="center">SECOND PILLAR</th>
-<th align="center">THIRD PILLAR</th>
-<th align="center">FOURTH PILLAR</th>
-</tr>
-<tr>
-<td align="center" width="25%"><img src="assets/members/member1.gif" alt="First Pillar portrait" width="150"></td>
-<td align="center" width="25%"><img src="assets/members/member2.gif" alt="Second Pillar portrait" width="150"></td>
-<td align="center" width="25%"><img src="assets/members/member3.gif" alt="Third Pillar portrait" width="150"></td>
-<td align="center" width="25%"><img src="assets/members/member4.gif" alt="Fourth Pillar portrait" width="150"></td>
-</tr>
-<tr>
-<td align="center"><strong>Name</strong></td>
-<td align="center"><strong>Name</strong></td>
-<td align="center"><strong>Name</strong></td>
-<td align="center"><strong>Name</strong></td>
-</tr>
-<tr>
-<td align="center">Grand Architect</td>
-<td align="center">Keeper of the Scriptures</td>
-<td align="center">Refiner of the Arts</td>
-<td align="center">Guardian of the Foundation</td>
+</td>
 </tr>
 </table>
 
-*Four Pillars, one Dao. Their work is the foundation upon which Thunder Dragon is being designed.*
+`cultivate` is a `while` loop. For counted loops, `circulate layer through 1 to 3 { … }` iterates over an inclusive range (`until` makes it exclusive, `by` sets a step), while `breakthrough` and `persist` act as `break` and `continue`.
 
-</div>
+*Thus does the cultivator circulate their essence until the final breath of qi is exhausted.*
 
-## VIII — The Sacred Scriptures
+### 5 · The Art of Refinement — Pills
 
-*The complete design belongs in the specification; this README is its threshold.*
+Thunder Dragon's defining philosophy is simple: **do not repeatedly question what has already been proven worthy.** Raw input is never silently trusted. It must be *refined* into a type, and the program must say what happens when refinement fails.
 
-The Thunder Dragon specification is organized into twelve principal chapters and four appendices:
+In the Foundation realm that discipline begins with `refine`:
 
-| Chapter | Subject |
+<table>
+<tr>
+<th width="50%">⚡ Thunder Dragon</th>
+<th width="50%">⚙️ C</th>
+</tr>
+<tr>
+<td valign="top">
+
+```text
+realm foundation
+
+awaken {
+    seal raw = "42"
+    seal qi = refine raw into Int otherwise 0
+    seal bad = refine "forty-two" into Int otherwise 0
+
+    proclaim("Refined: {qi}")
+    proclaim("Impure input falls back to: {bad}")
+}
+```
+
+</td>
+<td valign="top">
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+static int refine_int(const char *raw, int fallback) {
+    char *end;
+    long value = strtol(raw, &end, 10);
+    return (*raw != '\0' && *end == '\0')
+           ? (int)value : fallback;
+}
+
+int main(void) {
+    int qi  = refine_int("42", 0);
+    int bad = refine_int("forty-two", 0);
+    printf("Refined: %d\n", qi);
+    printf("Impure input falls back to: %d\n", bad);
+    return 0;
+}
+```
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+```text
+Refined: 42
+Impure input falls back to: 0
+```
+
+</td>
+</tr>
+</table>
+
+In C, the check is a helper you must remember to write and call. In Thunder Dragon, the Foundation realm makes `otherwise` **mandatory**: a conversion without a fallback does not compile.
+
+**Pills** carry this idea to its summit in the Profound Heaven realm. A Pill is a type refined to a guaranteed purity: a base type plus a `where` rule, in which `it` names the candidate value. Once a value passes refinement, the type itself records that the rule holds, so it never needs re-checking downstream. Pills are specified but not yet implemented; their complete syntax is defined in the language specification.
+
+### 6 · When the Disciple Errs — The Mentor Speaks
+
+A language for learners must explain its refusals. Bring a habit from C into a Foundation file:
+
+```text
+realm foundation
+
+awaken {
+    flow x = 5;
+}
+```
+
+and the checker answers (actual `td` 0.1.0 output):
+
+```text
+error[TD-S004] line 5: semicolons are not used in Thunder Dragon.
+  5 |     flow x = 5;
+    |               ^
+  mentor: a statement ends at the end of its line. Remove the ';'.
+
+The program was not run: 1 error(s) to fix.
+```
+
+Every diagnostic carries a code (`TD-S` syntax, `TD-R` realm, `TD-E` static error, `TD-W` warning, `TD-D` run-time deviation) and a **mentor** hint. `td explain TD-S004` explains any code in plain words.
+
+<details>
+<summary><b>📜 The Foundation Lexicon: every keyword available in 0.1.0</b></summary>
+
+<br>
+
+| Keyword | Conventional equivalent | Meaning |
+|:---|:---|:---|
+| `realm` | language level | Declares which realm this file uses |
+| `awaken` | `main` | The program's entry point |
+| `dao` | compile-time constant | An eternal law fixed before the program runs |
+| `seal` | `const` / `val` | Set once, never reassigned |
+| `flow` | `var` | May be reassigned |
+| `art` | function | A named technique with typed parameters |
+| `bestow` | `return` | Bestows a result on the caller |
+| `sense` | `if` | Runs a block when the condition is `yang` |
+| `otherwise` | `else` / fallback | Alternative branch; also the default after `refine` |
+| `cultivate` | `while` | Repeats while the condition is `yang` |
+| `circulate` … `through` | `for each` … `in` | One cycle per item of a range or list |
+| `to` / `until` / `by` | inclusive / exclusive range / step | `1 to 5`, `0 until 5`, `0 to 10 by 2` |
+| `breakthrough` | `break` | Leaves the innermost loop |
+| `persist` | `continue` | Skips to the next cycle |
+| `and` / `or` / `not` | `&&` / `\|\|` / `!` | Logical operators (short-circuit) |
+| `yang` / `yin` | `true` / `false` | The two halves of yin-yang |
+| `refine` … `into` | checked conversion | Refines raw text into a number |
+
+Run `td keywords` for the full table across every realm.
+
+</details>
+
+<div align="center">· ─────── ⚡ ─────── ·</div>
+
+<a id="tribulation"></a>
+
+<sub>第六章 · 天劫</sub>
+
+## VI. The Heavenly Tribulation — Refinement, Contracts and Testing
+
+> *"Let no promise escape the judgment of Heaven. Let no weakness remain concealed beneath the veil of execution."*
+
+In most languages, correctness rules live in comments, documentation or separate test files, where they drift out of date. Thunder Dragon proposes writing them **into the code**, where they can be checked and attacked automatically.
+
+| Technique | Role | Keywords | Realm |
+|:---|:---|:---|:---|
+| 丹 **Pills** | Establish the conditions a value must satisfy | `pill` `where` `it` | Profound Heaven |
+| 誓 **Oaths** | State what must be true before an art begins | `oath` | Profound Heaven |
+| 愿 **Vows** | State what must be true when an art returns | `vow` `outcome` `former` | Profound Heaven |
+| 心 **Hearts** | Preserve the invariants an object depends on | `heart` | Profound Heaven |
+| 劫 **Tribulations** | Generate inputs that strike those rules, especially at their boundaries | `tribulation` `withstand` `for` | Profound Heaven |
+
+The principle is unwavering: **a promise declared in the language shall not be silently abandoned.**
+
+**Guards already active in the Foundation prototype.** The full contract system is specified, not built. Even so, 0.1.0 already refuses several classes of error before or during a run:
+
+- **Before running:** static types, sealed values that are reassigned, `Int` and `Real` mixed without conversion, non-`Bool` conditions, missing `bestow`, and features from a higher realm.
+- **While running:** division by zero, index out of range, 64-bit integer overflow and runaway recursion halt the program with a **qi deviation** and a mentor hint, instead of producing silent garbage.
+
+<div align="center">· ─────── ⚡ ─────── ·</div>
+
+<a id="begin"></a>
+
+<sub>第七章 · 入门</sub>
+
+## VII. Begin Cultivation — Run the Foundation Realm
+
+*"A thousand-mile journey begins beneath one's feet."*
+
+**Requirement:** Python 3.8 or newer. On Windows, tick **"Add Python to PATH"** in the installer.
+
+**Path of the editor (recommended)**
+
+1. In VS Code, open **Extensions** (`Ctrl+Shift+X`), then **⋯ → Install from VSIX…**
+2. Choose [`0.1.0/thunder-dragon-0.1.0.vsix`](0.1.0/thunder-dragon-0.1.0.vsix). The extension bundles the interpreter.
+3. Create `hello.tdr`, write a program, and press **F5**.
+
+The extension adds syntax highlighting, live error underlines with mentor hovers, quick fixes (`Ctrl+.`), snippets and the Meditation Chamber.
+
+**Path of the terminal**
+
+```bash
+cd 0.1.0
+pip install .
+td run examples/hello.tdr
+```
+
+| Command | Purpose |
 |:---|:---|
-| I | Language Identity |
-| II | Paradigm |
-| III | Syntax Design |
-| IV | Data Types |
-| V | Memory Management |
-| VI | Unique Features |
-| VII | Sample Programs |
-| VIII | Technical Justification |
-| IX | Rubric Compliance Audit |
-| X | Implementation Roadmap |
-| XI | Future Studies |
-| XII | References |
+| `td run file.tdr` | Check the program, then run it |
+| `td check file.tdr` | Report errors and warnings without running |
+| `td meditate` | Open the **Meditation Chamber**, an interactive prompt |
+| `td explain TD-E104` | Explain an error code in beginner terms |
+| `td keywords` | List every keyword with its realm and conventional equivalent |
+| `td new my_program` | Create a starter program |
 
-**Appendices**
+Sample programs live in [`0.1.0/examples/`](0.1.0/examples), and deliberate mistakes that show off the mentor live in [`0.1.0/examples/mistakes/`](0.1.0/examples/mistakes). The complete setup guide is in the [prototype manual](0.1.0/README.md).
 
-- **A — Quick Reference**
-- **B — Formal Grammar (EBNF)**
-- **C — Realm Feature Matrix**
-- **D — Inspiration Notes**
+<div align="center">· ─────── ⚡ ─────── ·</div>
 
-<div align="center">
+<a id="scriptures"></a>
 
-### 📖 ENTER THE SACRED SCRIPTURES
+<sub>第八章 · 圣典</sub>
 
-[**Read the Complete Thunder Dragon Language Specification →**](docs/ThunderDragon-Specification.md)
+## VIII. The Sacred Scriptures — Documentation
 
-</div>
+*"Even the greatest cultivator must first comprehend the scriptures left by those who walked the path before him."*
 
-## IX — The Path to Ascension
+**What lives in this repository**
 
-*“The dragon is not summoned by declaration. It must be forged, stage by stage.”*
+| Path | Contents |
+|:---|:---|
+| [`0.1.0/README.md`](0.1.0/README.md) | Prototype manual: setup, commands, Foundation feature list, error codes |
+| [`0.1.0/interpreter/td/`](0.1.0/interpreter/td) | The interpreter: lexer → parser → checker → tree-walking interpreter |
+| [`0.1.0/vscode-extension/`](0.1.0/vscode-extension) | VS Code extension source |
+| [`0.1.0/examples/`](0.1.0/examples) | Sample programs and deliberate-mistake demonstrations |
+| [`0.1.0/tests/test_td.py`](0.1.0/tests/test_td.py) | 48 automated tests (`python -m pytest tests`) |
+| [`assets/`](assets) | Banner and Pillar artwork |
 
-Thunder Dragon is currently a proposed language specification. Its compiler and runtime have not yet been implemented.
+**The Language Specification** contains twelve principal chapters and four appendices:
 
-### Proposed implementation path
+<details>
+<summary><b>📖 Chapters and appendices of the specification</b></summary>
 
-| Stage | Work |
-|:---:|:---|
-| I | **Lexical Analysis** — recognize symbols and reserved keywords. |
-| II | **Syntax Analysis** — construct the Abstract Syntax Tree. |
-| III | **Semantic Analysis** — examine declarations, scopes, and language rules. |
-| IV | **Type Checking** — verify type compatibility. |
-| V | **Refinement Engine** — enforce Pill conditions and contracts. |
-| VI | **Execution Engine** — interpret or execute validated programs. |
-| VII | **The Steward** — implement the proposed generational garbage collector. |
-| VIII | **Tribulation Engine** — implement automated boundary testing. |
+<br>
 
-### Specification status
+| Scripture | Teachings Contained |
+|:---|:---|
+| I. Language Identity | Purpose, philosophy, design goals and limitations |
+| II. Paradigm | Imperative, object-oriented, functional and refinement paradigms |
+| III. Syntax Design | Keywords, statements, expressions and program structure |
+| IV. Data Types | Primitive types, complex types and the type system |
+| V. Memory Management | Allocation, object lifecycle and the Steward |
+| VI. Unique Features | Pills, Tribulations, contracts and Realms |
+| VII. Sample Programs | Four complete demonstration programs |
+| VIII. Technical Justification | Design decisions and comparisons with established languages |
+| IX. Rubric Compliance Audit | Requirements traceability and self-assessment |
+| X. Implementation Roadmap | Proposed compiler and runtime development |
+| XI. Future Studies | Further development of the Foundation and Nine Heavens |
+| XII. References | Technical and creative references |
 
-- [x] Language identity and design philosophy documented
-- [x] Programming paradigms specified
-- [x] Syntax and keywords specified
-- [x] Data type system designed
-- [x] Memory-management model designed
-- [x] Unique features specified
-- [x] Sample program designs prepared
-- [x] Technical justification documented
-- [x] Implementation roadmap proposed
-- [ ] Lexer implementation
-- [ ] Parser implementation
-- [ ] Semantic analyzer
-- [ ] Compiler or interpreter
-- [ ] Runtime environment
+**Appendices:** A · Quick Reference &nbsp;·&nbsp; B · Formal Grammar (EBNF) &nbsp;·&nbsp; C · Realm Feature Matrix &nbsp;·&nbsp; D · Inspiration Notes
+
+</details>
+
+<!-- The specification is not yet committed to this repository. Once it is added (e.g. at docs/ThunderDragon-Specification.md), link it here. -->
+<sub>The complete specification document is not yet published in this repository.</sub>
+
+<div align="center">· ─────── ⚡ ─────── ·</div>
+
+<a id="ascension"></a>
+
+<sub>第九章 · 飞升之路</sub>
+
+## IX. The Path to Ascension — Implementation Roadmap
+
+*"Even the mightiest dragon must first take form."*
+
+| Stage | Undertaking | Status |
+|:---:|:---|:---|
+| I | **Lexical Analysis.** Recognition of the sacred symbols and reserved keywords | ⚡ Foundation realm |
+| II | **Syntax Analysis.** Construction of the Abstract Syntax Tree | ⚡ Foundation realm |
+| III | **Semantic Analysis.** Declarations, scopes, sealing and realm gates | ⚡ Foundation realm |
+| IV | **Type Checking.** Verification of type compatibility | ⚡ Foundation realm |
+| V | **Refinement Engine.** Enforcement of Pill conditions and contracts | ○ Not started |
+| VI | **Execution Engine.** Execution of validated programs | ⚡ Tree-walking interpreter (Foundation) |
+| VII | **The Steward.** Generational garbage collection | ○ Not started (0.1.0 relies on Python's memory management) |
+| VIII | **Tribulation Engine.** Automated boundary testing | ○ Not started |
+
+<details open>
+<summary><b>Current development status</b></summary>
+
+<br>
+
+**Design**
+- [x] Language identity and design philosophy
+- [x] Programming paradigm specification
+- [x] Syntax and keyword specification
+- [x] Data type system design
+- [x] Memory management model
+- [x] Unique feature specification
+- [x] Sample program designs
+- [x] Technical justification
+- [x] Implementation roadmap
+
+**Foundation realm prototype (0.1.0)**
+- [x] Lexer
+- [x] Parser
+- [x] Semantic checker with mentor diagnostics
+- [x] Tree-walking interpreter
+- [x] Meditation Chamber (interactive prompt)
+- [x] VS Code extension
+- [x] 48 automated tests
+
+**Ascending realms**
+- [ ] Qi Gathering realm
+- [ ] Bone Tempering realm (Clans)
+- [ ] Profound Heaven realm (Pills and contracts)
+- [ ] Standalone runtime with the Steward
 - [ ] Automated Tribulation testing
 
-The checked items above describe specification and design work, not completed software components.
+</details>
 
-## X — The Dragon's Covenant
+<div align="center">· ─────── ⚡ ─────── ·</div>
 
-Thunder Dragon is guided by three principles:
+<sub>第十章 · 龙之盟</sub>
 
-### Refinement before Trust
+## X. The Dragon's Covenant — Philosophy
 
-A value should not be trusted merely because it has entered a program. Its required conditions should be made explicit.
+> *"To forge without refinement is to invite destruction. To promise without fulfillment is to deceive oneself. To advance without understanding is to court one's own downfall."*
 
-### Precision before Power
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
+<h3>Refinement<br>before Trust</h3>
+No value is worthy merely because it has entered the program.
+</td>
+<td align="center" width="33%" valign="top">
+<h3>Precision<br>before Power</h3>
+A language must define the conditions under which its power may be wielded.
+</td>
+<td align="center" width="33%" valign="top">
+<h3>Mastery<br>through Tribulation</h3>
+Every promise deserves examination. Every advancement must be earned.
+</td>
+</tr>
+</table>
 
-A language should provide expressive tools while also describing the conditions under which those tools may be used correctly.
-
-### Mastery through Tribulation
-
-Promises deserve examination. Boundaries deserve attention. A design becomes stronger when its assumptions are challenged.
-
----
+<br>
 
 <div align="center">
 
-# ⚡ THE DRAGON SHALL AWAKEN ⚡
+<img src="assets/thunder-dragon-banner.gif" alt="Thunder Dragon" width="220">
 
-*“Let the heavens bear witness. Let the thunder descend. From the ashes of uncertainty, a new Dao shall be forged.”*
+### ⚡ THE DRAGON HAS AWAKENED ⚡
 
-**THUNDER DRAGON PROGRAMMING LANGUAGE**
+*"Let the heavens bear witness. Let the thunder descend.*<br>
+*From the ashes of uncertainty, a new Dao shall be forged."*
 
-*Forged through Refinement · Governed by Precision · Designed for Mastery*
+**THUNDER DRAGON** &nbsp;·&nbsp; 雷 龙
+
+<sub>Forged through Refinement · Governed by Precision · Designed for Mastery</sub>
+
+<br>
+
+[↑ Return to the summit](#top)
 
 </div>
 
 ---
 
-<sub><strong>Project Disclaimer:</strong> Thunder Dragon is currently a proposed programming language specification developed as an academic project. Its syntax, semantics, compiler architecture, and runtime behavior are design proposals and have not yet been implemented or benchmarked. Code examples in this README are illustrative and their outputs are expected, not verified execution results.</sub>
+<sub>**Project status.** Thunder Dragon is an academic programming-language project. The full language (all realms, Pills, contracts, Tribulations and the Steward) is a design specification. Version 0.1.0 is a prototype interpreter that implements the Foundation realm only. Higher realms are recognised and reported, but not executed. No part of the language has been benchmarked, and it is not intended for production use.</sub>
