@@ -86,14 +86,18 @@ built on one conviction: *a value must be refined before it is trusted.*
 
 > *"He who accepts unrefined power invites calamity. He who tempers it shall command the heavens."*
 
-Most program errors begin the same way: a value arrives that nobody checked, a promise is made that nobody enforces, a boundary is left unexamined. Thunder Dragon is designed around removing those gaps.
+Most errors that plague the art of programming are born of a common folly: a value admitted without scrutiny, a promise uttered yet left unenforced, a boundary crossed without so much as a trial. Thus doth Thunder Dragon arise—not merely to mend the wounds of careless craft, but to abolish the very chasms through which such failures take root. For herein, no value shall pass unexamined, no covenant remain unfulfilled, and no boundary stand unwatched.
 
-It is a **general-purpose, statically typed, multi-paradigm** language. Beneath its cultivation vocabulary sits a familiar foundation: structured syntax, static types, imperative execution, object-oriented clans and functional arts. What sets it apart is that **correctness rules are written in the language itself**: refinement types (Pills), contracts (Oaths, Vows, Hearts) and generated boundary tests (Tribulations).
+The Thunder Dragon Programming Language is a general-purpose, statically typed, multi-paradigm scriptures, forged upon the ancient foundations of structured syntax, steadfast types, imperative execution, object-oriented clans, and functional arts.
 
-The vocabulary follows Chinese cultivation tradition, where a disciple tempers a foundation, refines their essence, endures tribulation and ascends realm by realm. In Thunder Dragon, the learner does the same: the language is unlocked one **Realm** at a time.
+Yet its distinction lies not in the arts it inherits, but in the sacred decree upon which it stands: the laws of correctness shall dwell within the language itself. Through Refinement Types, known as the Pills, every value must prove its worth before it may pass. Through Contracts—the Oaths, Vows, and Hearts—every promise shall be bound by the law of its fulfillment. And through the Tribulations, every boundary shall endure its trial, that no hidden flaw may escape the watchful eye.
+
+Thus stands Thunder Dragon: a language where correctness is no afterthought, but a sacred law, inscribed into the very foundation of its design.
+
+The vocabulary follows Chinese cultivation tradition, a disciple tempers a foundation, refines their essence, endures tribulation and ascends to the realm of draconic divinity.
 
 > [!NOTE]
-> **Where the Dragon stands today.** The full language is a **design specification**. Version **0.1.0** is a working **prototype interpreter for the Foundation realm only**, written in Python, with a VS Code extension and 48 automated tests. Every higher realm (Clans, Pills, contracts, Tribulations, Divine) and the Steward are specified but **not yet implemented**. Each section below marks which is which.
+> **Where the Dragon slumbers to this day and age.** The full language is a **design specification**. Version **0.1.0** is a working **prototype interpreter for the Foundation realm only**, written in Python, with a VS Code extension and 48 automated tests. Every higher realm (Clans, Pills, contracts, Tribulations, Divine) and the Steward are specified but **not yet implemented**. Each section below marks which is which.
 
 <div align="center">· ─────── ⚡ ─────── ·</div>
 
