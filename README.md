@@ -5,7 +5,7 @@
 
 *"From the chaos of unrefined data, shall arise the order of the Dragon."*
 
-![Thunder Dragon Banner](assets/thunder-dragon-banner.png)
+![Thunder Dragon Banner](assets/thunder-dragon-banner.gif)
 
 **A language forged through refinement, governed by precision, and designed for mastery.**
 
@@ -17,7 +17,7 @@
 
 | First Pillar | Second Pillar | Third Pillar | Fourth Pillar |
 |:---:|:---:|:---:|:---:|
-| ![Member 1](assets/members/member1.png) | ![Member 2](assets/members/member2.png) | ![Member 3](assets/members/member3.png) | ![Member 4](assets/members/member4.png) |
+| ![Member 1](assets/members/member1.gif) | ![Member 2](assets/members/member2.gif) | ![Member 3](assets/members/member3.gif) | ![Member 4](assets/members/member4.gif) |
 | **Name** | **Name** | **Name** | **Name** |
 | Grand Architect | Keeper of the Scriptures | Refiner of the Arts | Guardian of the Foundation |
 
