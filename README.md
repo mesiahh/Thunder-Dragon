@@ -48,28 +48,28 @@ built on one conviction: *a value must be refined before it is trusted.*
 <td align="center" width="50%">
 <img src="assets/members/member1.gif" alt="First Pillar" width="220"><br>
 <sub>FIRST PILLAR</sub><br>
-<b>Name</b><br>
-<i>Grand Architect</i>
+<b>Laurenz Mesiah Palanas</b><br>
+<i>The Thunder Genesis Dragon Sovereign</i>
 </td>
 <td align="center" width="50%">
 <img src="assets/members/member2.gif" alt="Second Pillar" width="220"><br>
 <sub>SECOND PILLAR</sub><br>
-<b>Name</b><br>
-<i>Keeper of the Scriptures</i>
+<b>Von Malingin</b><br>
+<i>The Keeper of the Thunder Scriptures</i>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 <img src="assets/members/member3.gif" alt="Third Pillar" width="220"><br>
 <sub>THIRD PILLAR</sub><br>
-<b>Name</b><br>
-<i>Refiner of the Arts</i>
+<b>Myles Oncines</b><br>
+<i>Refiner of the Thunder Poison Draconic Arts</i>
 </td>
 <td align="center" width="50%">
 <img src="assets/members/member4.gif" alt="Fourth Pillar" width="220"><br>
 <sub>FOURTH PILLAR</sub><br>
-<b>Name</b><br>
-<i>Guardian of the Foundation</i>
+<b>Nathanne Constiniano</b><br>
+<i>The Sleeping Guardian of the Thunder Foundation</i>
 </td>
 </tr>
 </table>
