@@ -18,8 +18,8 @@
 | First Pillar | Second Pillar | Third Pillar | Fourth Pillar |
 |:---:|:---:|:---:|:---:|
 | ![Member 1](assets/members/member1.gif) | ![Member 2](assets/members/member2.gif) | ![Member 3](assets/members/member3.gif) | ![Member 4](assets/members/member4.gif) |
-| **Name** | **Name** | **Name** | **Name** |
-| Grand Architect | Keeper of the Scriptures | Refiner of the Arts | Guardian of the Foundation |
+| Laurenz Mesiah A. Palanas | Von Malingin | Myles Oncines | Nathanne Constiniano |
+| The Thunder Grand Architect | The Keeper of the Thunder Scriptures | Refiner of the Thunder Poison Draconic Arts | Sleeping Guardian of the Thunder Foundation |
 
 *Four Pillars, one Dao. Bound by the covenant of creation, they seek to forge a language worthy of ascending beyond mortal conventions.*
 
