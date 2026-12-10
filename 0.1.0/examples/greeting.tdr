@@ -1,0 +1,8 @@
+~~ greeting.tdr: input, output and refine (spec section 3.6)
+realm foundation
+
+awaken {
+    seal name = inquire("What is your name? ")
+    seal age = refine inquire("Age: ") into Int otherwise 0
+    proclaim("Welcome, {name}. In ten years you will be {age + 10}.")
+}

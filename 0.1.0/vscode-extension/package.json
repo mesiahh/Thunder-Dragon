@@ -1,0 +1,85 @@
+{
+  "name": "thunder-dragon",
+  "displayName": "Thunder Dragon",
+  "description": "Thunder Dragon language support: syntax highlighting, run with F5, live error checking with mentor hints, the meditation chamber (REPL), snippets and keyword hovers. Includes the Foundation realm interpreter.",
+  "version": "0.1.0",
+  "publisher": "thunder-dragon-group",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "engines": { "vscode": "^1.75.0" },
+  "categories": ["Programming Languages", "Snippets", "Linters", "Education"],
+  "keywords": ["thunder dragon", "tdr", "education", "cultivation", "programming language"],
+  "main": "./extension.js",
+  "activationEvents": ["onLanguage:thunderdragon"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "thunderdragon",
+        "aliases": ["Thunder Dragon", "thunderdragon", "TD"],
+        "extensions": [".tdr"],
+        "configuration": "./language-configuration.json",
+        "icon": { "light": "./images/file-icon.png", "dark": "./images/file-icon.png" }
+      }
+    ],
+    "grammars": [
+      { "language": "thunderdragon", "scopeName": "source.thunderdragon", "path": "./syntaxes/thunder-dragon.tmLanguage.json" }
+    ],
+    "snippets": [
+      { "language": "thunderdragon", "path": "./snippets/thunder-dragon.json" }
+    ],
+    "commands": [
+      { "command": "thunderDragon.run", "title": "Run Program", "category": "Thunder Dragon", "icon": "$(play)" },
+      { "command": "thunderDragon.check", "title": "Check Program for Errors", "category": "Thunder Dragon" },
+      { "command": "thunderDragon.meditate", "title": "Open Meditation Chamber (interactive prompt)", "category": "Thunder Dragon" },
+      { "command": "thunderDragon.newProgram", "title": "New Foundation Program", "category": "Thunder Dragon" },
+      { "command": "thunderDragon.keywords", "title": "Show Keyword Reference", "category": "Thunder Dragon" },
+      { "command": "thunderDragon.explain", "title": "Explain Error Code", "category": "Thunder Dragon" }
+    ],
+    "menus": {
+      "editor/title/run": [
+        { "command": "thunderDragon.run", "when": "resourceLangId == thunderdragon", "group": "navigation" }
+      ],
+      "editor/context": [
+        { "command": "thunderDragon.run", "when": "resourceLangId == thunderdragon", "group": "navigation" }
+      ],
+      "commandPalette": [
+        { "command": "thunderDragon.explain", "when": "false" }
+      ]
+    },
+    "keybindings": [
+      { "command": "thunderDragon.run", "key": "f5", "when": "editorLangId == thunderdragon && !inDebugMode" },
+      { "command": "thunderDragon.run", "key": "ctrl+f5", "mac": "cmd+f5", "when": "editorLangId == thunderdragon" },
+      { "command": "thunderDragon.check", "key": "f6", "when": "editorLangId == thunderdragon" }
+    ],
+    "configuration": {
+      "title": "Thunder Dragon",
+      "properties": {
+        "thunderDragon.pythonPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the Python 3 executable. Leave empty to detect it automatically (py, python, python3)."
+        },
+        "thunderDragon.useBundledInterpreter": {
+          "type": "boolean",
+          "default": true,
+          "description": "Use the Thunder Dragon interpreter bundled with this extension. Turn off to use a 'td' command you installed with pip."
+        },
+        "thunderDragon.tdCommand": {
+          "type": "string",
+          "default": "td",
+          "description": "The 'td' command to use when the bundled interpreter is turned off."
+        },
+        "thunderDragon.checkWhileTyping": {
+          "type": "boolean",
+          "default": true,
+          "description": "Check for errors while you type (otherwise only when the file is opened or saved)."
+        },
+        "thunderDragon.pauseAfterRun": {
+          "type": "boolean",
+          "default": true,
+          "description": "Keep the run terminal open after the program ends, until you press Enter (like Dev-C++)."
+        }
+      }
+    }
+  }
+}

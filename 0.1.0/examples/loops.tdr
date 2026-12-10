@@ -1,0 +1,20 @@
+~~ loops.tdr: cultivate, circulate, breakthrough and persist (spec section 3.9)
+realm foundation
+
+awaken {
+    flow qi = 3
+    cultivate (qi > 0) {
+        proclaim("Circulating... {qi} left")
+        qi -= 1
+    }
+
+    circulate layer through 1 to 3 {
+        proclaim("Layer {layer} breached")
+    }
+
+    circulate n through 1 to 10 {
+        sense (n % 2 == 0) { persist }      ~~ skip even numbers
+        sense (n > 7) { breakthrough }      ~~ stop after 7
+        proclaim(n)
+    }
+}

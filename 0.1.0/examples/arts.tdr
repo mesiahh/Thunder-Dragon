@@ -1,0 +1,31 @@
+~~ arts.tdr: arts (functions), defaults, named arguments, recursion (spec section 3.10)
+realm foundation
+
+art power_level(layer: Int, bonus: Int = 0) -> Int {
+    bestow layer * 100 + bonus
+}
+
+art double(n: Int) -> Int => n * 2
+
+art grade_of(purity: Int) -> Scroll {
+    sense (purity >= 90) {
+        bestow "Heaven grade"
+    } otherwise sense (purity >= 60) {
+        bestow "Earth grade"
+    }
+    bestow "Mortal grade"
+}
+
+art layers_to_breakthrough(layer: Int) -> Int {
+    ~~ recursion: count the layers left until the ninth
+    sense (layer >= 9) { bestow 0 }
+    bestow 1 + layers_to_breakthrough(layer + 1)
+}
+
+awaken {
+    proclaim(power_level(3))
+    proclaim(power_level(3, bonus = 50))
+    proclaim(double(5))
+    proclaim(grade_of(87))
+    proclaim("From layer 4: {layers_to_breakthrough(4)} layers to go")
+}

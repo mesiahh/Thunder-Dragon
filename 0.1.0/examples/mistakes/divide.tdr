@@ -1,0 +1,7 @@
+~~ A run-time deviation: division by zero
+realm foundation
+
+awaken {
+    seal disciples = 0
+    proclaim("Pills each: {12 / disciples}")
+}
