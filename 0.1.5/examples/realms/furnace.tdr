@@ -1,0 +1,49 @@
+~~ furnace.tdr: Alchemy Furnace
+realm profound_heaven
+domain furnace
+
+pill Heat: Int where 100 <= it and it <= 900
+pill Purity: Int where 0 <= it and it <= 100
+pill Minutes: Int where 1 <= it and it <= 60
+
+art purity_at(h: Heat) -> Purity {
+    ~~ purity peaks at 500 degrees and drops 1 point per 4 degrees away from it
+    bestow 100 - (h - 500).abs() / 4             ~~ proven: always 0 to 100
+}
+
+art grade_of(p: Purity) -> Scroll {
+    divine (p) {
+        90 to 100 => bestow "Heaven grade"
+        60 to 89  => bestow "Earth grade"
+        0 to 59   => bestow "Mortal grade"
+    }
+}
+
+art brew_minutes(p: Purity) -> Fate<Minutes, Flaw> {
+    ~~ purer pills brew longer
+    bestow refine p / 2 into Minutes
+}
+
+tribulation "purity always stays in range" for h: Heat {
+    seal p = purity_at(h)
+    withstand 0 <= p and p <= 100
+}
+
+tribulation "every purity has a grade" for p: Purity {
+    withstand grade_of(p) != ""
+}
+
+tribulation "every purity has a brewing time" for p: Purity {
+    withstand brew_minutes(p).is_boon
+}
+
+awaken {
+    seal temps: List<Heat> = [300, 450, 500]
+    circulate h through temps {
+        seal p = purity_at(h)
+        divine (brew_minutes(p)) {
+            Boon(m) => proclaim("{h} degrees: purity {p}, {grade_of(p)}, brew {m} min")
+            Bane(f) => proclaim("{h} degrees: cannot brew ({f.message})")
+        }
+    }
+}

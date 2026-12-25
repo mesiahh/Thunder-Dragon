@@ -1,0 +1,71 @@
+~~ storehouse.tdr: Sect Storehouse inventory
+realm profound_heaven
+domain storehouse
+
+dao LOW_STOCK: Int = 5
+
+pill Quantity: Int where it >= 0
+pill Batch: Int where 1 <= it and it <= 500
+
+clan Herb {
+    seal name: Scroll
+    flow qty: Quantity
+
+    art withdraw(amount: Batch) -> Fate<Quantity, Flaw> {
+        seal left = seize refine self.qty - amount into Quantity
+        self.qty = left
+        bestow Boon(left)
+    }
+
+    art restock(amount: Batch) {
+        self.qty = self.qty + amount            ~~ proven: Quantity + Batch >= 1
+    }
+
+    art status() -> Scroll {
+        sense (self.qty <= LOW_STOCK) {
+            bestow "{self.name}: {self.qty} (low stock)"
+        }
+        bestow "{self.name}: {self.qty}"
+    }
+}
+
+art total_units(herbs: List<Herb>) -> Int {
+    flow sum = 0
+    circulate h through herbs {
+        sum += h.qty
+    }
+    bestow sum
+}
+
+art show(title: Scroll, herbs: List<Herb>) {
+    proclaim("== {title} ==")
+    circulate h through herbs {
+        proclaim(h.status())
+    }
+}
+
+awaken {
+    seal herbs = [
+        forge Herb("Spirit Grass", 12),
+        forge Herb("Jade Lotus", 4),
+        forge Herb("Fire Root", 30)
+    ]
+    show("Storehouse at dawn", herbs)
+
+    seal grass = herbs[0]
+    circulate attempt through 1 to 3 {
+        seal raw = inquire("Withdraw Spirit Grass (attempt {attempt}): ")
+        divine (refine raw into Batch) {
+            Bane(f) => proclaim("  Rejected input: {f.message}")
+            Boon(n) => divine (grass.withdraw(n)) {
+                Boon(left) => proclaim("  Granted {n}. Remaining: {left}")
+                Bane(f)    => proclaim("  Refused: {f.message}")
+            }
+        }
+    }
+
+    herbs[1].restock(10)
+    show("Storehouse at dusk", herbs)
+    seal total = herbs ~> total_units()
+    proclaim("Total units: {total}")
+}

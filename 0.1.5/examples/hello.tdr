@@ -1,0 +1,6 @@
+~~ hello.tdr: Hello World in Thunder Dragon
+realm foundation
+
+awaken {
+    proclaim("Hello, World!")
+}

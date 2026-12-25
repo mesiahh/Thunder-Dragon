@@ -1,0 +1,105 @@
+~~ vault.tdr: Spirit Stone Vault
+realm profound_heaven
+domain vault
+
+pill Stones: Int where it >= 0
+pill Amount: Int where it > 0
+pill Rate: Int where 0 <= it and it <= 20
+
+grade Rank { Outer, Inner, Core }
+
+scripture Describable {
+    art describe() -> Scroll
+}
+
+formless clan Vault comprehends Describable {
+    seal owner: Scroll
+    inner flow balance: Stones
+    ancestral flow opened: Int = 0
+
+    heart self.owner != ""
+
+    origin(owner: Scroll, deposit: Stones) {
+        self.owner = owner
+        self.balance = deposit
+        Vault.opened += 1
+    }
+
+    art deposit(amount: Amount) {
+        self.balance = self.balance + amount     ~~ proven: Stones + Amount >= 1
+    }
+
+    art withdraw(amount: Amount) -> Fate<Stones, Flaw>
+        vow self.balance <= former(self.balance)
+    {
+        seal next = seize refine self.balance - amount into Stones
+        self.balance = next
+        bestow Boon(next)
+    }
+
+    formless art rank() -> Rank
+
+    art describe() -> Scroll {
+        bestow "{self.owner} holds {self.balance} stones ({self.rank()})"
+    }
+}
+
+clan DiscipleVault descends Vault {
+    surpass art rank() -> Rank => Rank.Outer
+}
+
+clan ElderVault descends Vault {
+    seal rate: Rate
+
+    origin(owner: Scroll, deposit: Stones, rate: Rate) {
+        ancestor.origin(owner, deposit)
+        self.rate = rate
+    }
+
+    art grant_interest() {
+        self.balance = self.balance + self.balance * self.rate / 100   ~~ proven >= 0
+    }
+
+    surpass art rank() -> Rank {
+        sense (self.balance >= 1000) { bestow Rank.Core }
+        bestow Rank.Inner
+    }
+
+    surpass art describe() -> Scroll {
+        bestow ancestor.describe() + " at {self.rate}% interest"
+    }
+}
+
+art transfer(giver: Vault, receiver: Vault, amount: Amount) -> Fate<Stones, Flaw>
+    oath giver != receiver
+{
+    seal left = seize giver.withdraw(amount)
+    receiver.deposit(amount)
+    bestow Boon(left)
+}
+
+art show(vaults: List<Vault>) {
+    circulate v through vaults {
+        proclaim("  " + v.describe())
+    }
+}
+
+awaken {
+    seal bai = forge DiscipleVault("Bai Lan", 120)
+    seal qiu = forge ElderVault("Elder Qiu", 950, 10)
+    seal vaults: List<Vault> = [bai, qiu]
+
+    proclaim("Vaults opened: {Vault.opened}")
+    show(vaults)
+
+    seal requests: List<Amount> = [200, 70]
+    circulate amount through requests {
+        divine (transfer(bai, qiu, amount)) {
+            Boon(left) => proclaim("Transfer of {amount} done. Bai Lan keeps {left}")
+            Bane(f)    => proclaim("Transfer of {amount} refused: {f.message}")
+        }
+    }
+
+    qiu.grant_interest()
+    show(vaults)
+}

@@ -1,0 +1,279 @@
+{
+  "New foundation program": {
+    "prefix": [
+      "realm",
+      "newprogram"
+    ],
+    "body": [
+      "~~ ${TM_FILENAME}: ${1:what this program does}",
+      "realm foundation",
+      "",
+      "awaken {",
+      "\t$0",
+      "}"
+    ],
+    "description": "A complete foundation-realm program with an awaken block"
+  },
+  "awaken block": {
+    "prefix": "awaken",
+    "body": [
+      "awaken {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Program entry point"
+  },
+  "proclaim (print)": {
+    "prefix": "proclaim",
+    "body": [
+      "proclaim(\"$1\")$0"
+    ],
+    "description": "Print a value followed by a newline"
+  },
+  "inquire (input)": {
+    "prefix": "inquire",
+    "body": [
+      "seal ${1:answer} = inquire(\"${2:Your answer: }\")$0"
+    ],
+    "description": "Read a line of text from the user"
+  },
+  "refine number from input": {
+    "prefix": [
+      "refine",
+      "readint"
+    ],
+    "body": [
+      "seal ${1:number} = refine inquire(\"${2:Enter a number: }\") into ${3|Int,Real|} otherwise ${4:0}$0"
+    ],
+    "description": "Read a number safely: use a default if the text is not a number"
+  },
+  "seal (immutable)": {
+    "prefix": "seal",
+    "body": [
+      "seal ${1:name} = ${2:value}$0"
+    ],
+    "description": "A value that never changes"
+  },
+  "flow (mutable)": {
+    "prefix": "flow",
+    "body": [
+      "flow ${1:name} = ${2:value}$0"
+    ],
+    "description": "A variable that can change"
+  },
+  "dao (constant)": {
+    "prefix": "dao",
+    "body": [
+      "dao ${1:NAME}: ${2|Int,Real,Bool,Rune,Scroll|} = ${3:value}$0"
+    ],
+    "description": "A compile-time constant"
+  },
+  "sense (if)": {
+    "prefix": "sense",
+    "body": [
+      "sense (${1:condition}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Run a block when the condition is yang"
+  },
+  "sense / otherwise (if / else)": {
+    "prefix": [
+      "senseo",
+      "ifelse"
+    ],
+    "body": [
+      "sense (${1:condition}) {",
+      "\t$2",
+      "} otherwise {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Choose between two blocks"
+  },
+  "sense chain (if / else if / else)": {
+    "prefix": [
+      "sensechain",
+      "elseif"
+    ],
+    "body": [
+      "sense (${1:first}) {",
+      "\t$2",
+      "} otherwise sense (${3:second}) {",
+      "\t$4",
+      "} otherwise {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Check several conditions in order"
+  },
+  "cultivate (while)": {
+    "prefix": [
+      "cultivate",
+      "while"
+    ],
+    "body": [
+      "cultivate (${1:condition}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Repeat while the condition is yang"
+  },
+  "circulate through a range (for)": {
+    "prefix": [
+      "circulate",
+      "for"
+    ],
+    "body": [
+      "circulate ${1:i} through ${2:1} ${3|to,until|} ${4:10} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Repeat for each number in a range"
+  },
+  "circulate through a list (for each)": {
+    "prefix": [
+      "circulatelist",
+      "foreach"
+    ],
+    "body": [
+      "circulate ${1:item} through ${2:items} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Repeat for each item in a list"
+  },
+  "art (function returning a value)": {
+    "prefix": [
+      "art",
+      "function"
+    ],
+    "body": [
+      "art ${1:name}(${2:value}: ${3:Int}) -> ${4:Int} {",
+      "\t$0",
+      "\tbestow ${2:value}",
+      "}"
+    ],
+    "description": "Declare an art that bestows a value"
+  },
+  "art (no return value)": {
+    "prefix": [
+      "artv",
+      "procedure"
+    ],
+    "body": [
+      "art ${1:name}(${2:value}: ${3:Int}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Declare an art that does not return a value"
+  },
+  "art (single expression)": {
+    "prefix": "arte",
+    "body": [
+      "art ${1:name}(${2:n}: ${3:Int}) -> ${4:Int} => ${0:n * 2}"
+    ],
+    "description": "Declare a one-line art"
+  },
+  "list": {
+    "prefix": "list",
+    "body": [
+      "flow ${1:items}: List<${2:Int}> = []$0"
+    ],
+    "description": "An empty list with a type"
+  },
+  "divine (match)": {
+    "prefix": "divine",
+    "body": [
+      "divine (${1:value}) {",
+      "\t${2:pattern} => ${3:statement}",
+      "\t_ => ${4:statement}",
+      "}"
+    ],
+    "description": "divine: match a value against patterns (qi_gathering)"
+  },
+  "Fate art": {
+    "prefix": "fate",
+    "body": [
+      "art ${1:name}(${2:text}: Scroll) -> Fate<${3:Int}, Flaw> {",
+      "\tseal ${4:n} = seize refine ${2:text} into ${3:Int}",
+      "\tbestow Boon(${4:n})",
+      "}"
+    ],
+    "description": "art that bestows a Fate (qi_gathering)"
+  },
+  "grade (enum)": {
+    "prefix": "grade",
+    "body": [
+      "grade ${1:Rank} { ${2:Outer}, ${3:Inner}, ${4:Core} }"
+    ],
+    "description": "grade: an enumeration (qi_gathering)"
+  },
+  "clan (class)": {
+    "prefix": "clan",
+    "body": [
+      "clan ${1:Disciple} {",
+      "\tseal ${2:name}: Scroll",
+      "\tflow ${3:merit}: Int = 0",
+      "",
+      "\tart ${4:summary}() -> Scroll => \"{self.${2:name}}: {self.${3:merit}}\"",
+      "}"
+    ],
+    "description": "clan: a class (bone_tempering)"
+  },
+  "clan descends (inheritance)": {
+    "prefix": "descends",
+    "body": [
+      "clan ${1:Child} descends ${2:Parent} {",
+      "\tsurpass art ${3:name}() -> ${4:Scroll} {",
+      "\t\tbestow ancestor.${3:name}()",
+      "\t}",
+      "}"
+    ],
+    "description": "inheritance with surpass and ancestor (bone_tempering)"
+  },
+  "forge (new object)": {
+    "prefix": "forge",
+    "body": [
+      "seal ${1:obj} = forge ${2:Clan}(${3})"
+    ],
+    "description": "forge: create a clan member"
+  },
+  "pill (refinement type)": {
+    "prefix": "pill",
+    "body": [
+      "pill ${1:Quantity}: ${2:Int} where ${3:it >= 0}"
+    ],
+    "description": "pill: a type with a rule (profound_heaven)"
+  },
+  "tribulation (property test)": {
+    "prefix": "tribulation",
+    "body": [
+      "tribulation \"${1:description}\" for ${2:x}: ${3:Int} {",
+      "\twithstand ${4:condition}",
+      "}"
+    ],
+    "description": "tribulation: a property test run with td tribulate / F7 (profound_heaven)"
+  },
+  "art with contracts": {
+    "prefix": "oath",
+    "body": [
+      "art ${1:name}(${2:n}: Int) -> Int",
+      "\toath ${3:n >= 0}",
+      "\tvow ${4:outcome >= 0}",
+      "{",
+      "\tbestow ${5:n}",
+      "}"
+    ],
+    "description": "art with an oath (precondition) and vow (postcondition)"
+  },
+  "seclude (resource)": {
+    "prefix": "seclude",
+    "body": [
+      "seclude (seal ${1:book} = files.open(\"${2:ledger.txt}\")) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "seclude: use a resource and release it automatically"
+  }
+}

@@ -1,0 +1,15 @@
+domain sect.ranks
+absorb std.math { sqrt }
+
+dao BASE: Int = 10
+grade Rank { Outer, Inner, Core }
+
+art strength(qi: Real) -> Real => sqrt(qi) * 10.0
+art stipend(r: Rank) -> Int {
+    divine (r) {
+        Rank.Outer => bestow BASE
+        Rank.Inner => bestow BASE * 2
+        Rank.Core  => bestow BASE * 6
+    }
+}
+secret art hidden() -> Int => 1

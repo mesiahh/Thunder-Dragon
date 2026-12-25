@@ -1,0 +1,7 @@
+~~ A deliberate mistake: changing a sealed value (spec section 6.4.1)
+realm foundation
+
+awaken {
+    seal count = 3
+    count = count - 1
+}

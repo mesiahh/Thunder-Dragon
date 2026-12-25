@@ -1,0 +1,56 @@
+~~ cultivation_log.tdr: a foundation-realm problem-solving program
+~~ A disciple records qi gathered each day. The program validates every entry,
+~~ computes totals and an average, finds the best day, and reports progress
+~~ toward the next layer.
+realm foundation
+
+dao QI_PER_LAYER: Int = 100
+dao DAYS: Int = 5
+
+art average(values: List<Int>) -> Real {
+    sense (values.empty) { bestow 0.0 }
+    bestow values.sum().to_real() / values.size.to_real()
+}
+
+art progress_bar(amount: Int, goal: Int) -> Scroll {
+    seal filled = amount * 20 / goal
+    bestow "[" + "#".repeat(filled) + ".".repeat(20 - filled) + "]"
+}
+
+awaken {
+    proclaim("== Cultivation log for {DAYS} days ==")
+    flow log: List<Int> = []
+    flow day = 1
+    cultivate (day <= DAYS) {
+        seal raw = inquire("Qi gathered on day {day}: ")
+        seal qi = refine raw into Int otherwise -1
+        sense (qi < 0 or qi > 50) {
+            proclaim("  A day holds 0 to 50 qi. Please try again.")
+        } otherwise {
+            log.add(qi)
+            day += 1
+        }
+    }
+
+    seal total = log.sum()
+    flow best_day = 1
+    circulate i through 0 until log.size {
+        sense (log[i] > log[best_day - 1]) {
+            best_day = i + 1
+        }
+    }
+
+    proclaim("Total qi: {total}")
+    proclaim("Average per day: {average(log)}")
+    proclaim("Best day: day {best_day} with {log[best_day - 1]} qi")
+
+    seal layers = total / QI_PER_LAYER
+    seal remainder = total % QI_PER_LAYER
+    proclaim("Layers broken through: {layers}")
+    proclaim("Toward the next layer: {progress_bar(remainder, QI_PER_LAYER)} {remainder}/{QI_PER_LAYER}")
+    sense (remainder >= 80) {
+        proclaim("The barrier trembles. Breakthrough is near!")
+    } otherwise {
+        proclaim("Keep cultivating.")
+    }
+}

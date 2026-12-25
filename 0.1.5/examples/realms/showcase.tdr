@@ -1,0 +1,132 @@
+~~ showcase.tdr: a tour of the higher realms (domains, grades, generics, collections, art values, contracts)
+absorb sect.ranks
+absorb sect.ranks as r2
+absorb std.random
+absorb std.math as m
+
+grade Shape { Circle(radius: Real), Square(side: Real), Point }
+
+scripture Measured {
+    art measure() -> Real
+}
+
+clan Box<T> {
+    flow item: T
+    art get() -> T => self.item
+    art put(x: T) { self.item = x }
+}
+
+art largest<T comprehends Measured>(items: List<T>) -> Real {
+    flow best = 0.0
+    circulate x through items {
+        sense (x.measure() > best) { best = x.measure() }
+    }
+    bestow best
+}
+
+clan Rod comprehends Measured {
+    seal len: Real
+    art measure() -> Real => self.len
+}
+
+clan Scrollcase comprehends Releasable {
+    seal label: Scroll
+    art release() { proclaim("released {self.label}") }
+}
+
+art area(s: Shape) -> Real {
+    divine (s) {
+        Circle(r) => bestow 3.0 * r * r
+        Square(x) => bestow x * x
+        Point => bestow 0.0
+    }
+}
+
+art classify(c: Rune) -> Scroll {
+    divine (c) {
+        'a' to 'z' => bestow "lower"
+        '0' to '9' => bestow "digit"
+        _ => bestow "other"
+    }
+}
+
+art safe_div(a: Int, b: Int) -> Int
+    oath b != 0
+    vow outcome * b <= a
+{
+    bestow a / b
+}
+
+awaken {
+    proclaim(ranks.stipend(ranks.Rank.Core))
+    proclaim(r2.BASE)
+    proclaim(ranks.strength(4.0))
+    proclaim(m.PI > 3.0)
+    random.seed(1)
+    seal d = random.roll(1, 6)
+    proclaim(d >= 1 and d <= 6)
+
+    seal b = forge Box<Int>(5)
+    b.put(7)
+    proclaim(b.get())
+    seal b2 = forge Box("text")
+    proclaim(b2.get().upper())
+
+    seal rods = [forge Rod(2.5), forge Rod(4.0)]
+    proclaim(largest(rods))
+
+    seal shapes: List<Shape> = [Shape.Circle(1.0), Shape.Square(2.0), Shape.Point]
+    circulate s through shapes { proclaim("{s} area {area(s)}") }
+
+    seal ages: Ledger<Scroll, Int> = ["Mei": 17, "Han": 20]
+    ages["Lin"] = 15
+    ages.put("Bo", 30)
+    proclaim(ages.size)
+    proclaim(ages["Mei"] otherwise 0)
+    proclaim(ages["Zed"] otherwise -1)
+    circulate pair through ages { proclaim("{pair.0} is {pair.1}") }
+    proclaim(ages.keys)
+
+    seal tags: Set<Scroll> = ["a", "b", "a"]
+    proclaim(tags.size)
+    tags.add("c")
+    proclaim(tags.contains("c"))
+
+    seal grid = Array<Int>(3, 0)
+    grid[1] = 9
+    proclaim(grid)
+    seal arr: Array<Int> = [3, 1, 2]
+    arr.sort()
+    proclaim(arr)
+
+    seal nums = [1, 2, 3, 4, 5, 6]
+    seal evens = nums.filter(art (n: Int) => n % 2 == 0)
+    proclaim(evens)
+    proclaim(nums.map(art (n: Int) => n * n))
+    proclaim(nums.any(art (n: Int) => n > 5))
+    proclaim(nums.count(art (n: Int) => n > 2))
+    seal twice: art (Int) -> Int = art (n: Int) -> Int => n * 2
+    proclaim(twice(21))
+
+    seal maybe: Scroll? = wu
+    proclaim(maybe?.size otherwise 0)
+    seal found = nums.first()
+    divine (found) {
+        wu => proclaim("none")
+        n => proclaim("first {n}")
+    }
+    seal pt = (3, "x")
+    proclaim(pt.1)
+    proclaim(classify('q') + classify('5') + classify('!'))
+    proclaim(safe_div(7, 2))
+    seclude (seal sc = forge Scrollcase("ledger")) {
+        proclaim("using {sc.label}")
+    }
+    proclaim(cosmos.args.size)
+    proclaim(nums.get(10) otherwise -1)
+    proclaim(2 ** 10)
+    proclaim(7.0 / 2.0)
+    proclaim([1.5, 2.5].sum())
+    seal empty: List<Real> = []
+    proclaim(empty.sum())
+}
